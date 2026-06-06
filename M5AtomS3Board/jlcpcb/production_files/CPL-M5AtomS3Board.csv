@@ -1,0 +1,10 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+R1,10k,R_0603_1608Metric,-1.715,4.445,0.0,top
+R2,10k,R_0603_1608Metric,1.715,2.54,0.0,top
+R3,10k,R_0603_1608Metric,-1.715,-5.715,0.0,top
+R4,10k,R_0603_1608Metric,1.715,-7.565,0.0,top
+SW1,SW_Push,switch,-3.1125,3.525,90.0,top
+SW2,SW_Push,switch,3.1125,3.515,-90.0,top
+SW3,SW_Push,switch,-3.0725,-6.635,90.0,top
+SW4,SW_Push,switch,3.1125,-6.645,-90.0,top
+U1,~,AtomS3,0.0,-2.54,0.0,top
